@@ -43,5 +43,9 @@ public class Rol {
         this.descripcion = descripcion;
     }
 
+    @Override
+    public String toString() {
+        return nombre + " - " + descripcion;
+    }
 
 }
